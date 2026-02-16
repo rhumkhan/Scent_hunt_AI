@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+torch
+transformers
+faiss-cpu
+scikit-learn
+pandas
+py2neo
+cryptography
+python-dotenv
+streamlit
+plotly
+requests
+
